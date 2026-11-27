@@ -1,0 +1,7 @@
+{
+  "name": "office-drama",
+  "version": "0.1.0",
+  "description": "Make a multi-agent team feel like a real office: persistent characters, favourites and a nemesis, a break room, an HR desk that escalates fights to you, and end-of-run awards. The drama never changes the work.",
+  "license": "MIT",
+  "keywords": ["agents", "multi-agent", "personality", "fun", "team"]
+}

@@ -1,0 +1,27 @@
+{
+  "version": 1,
+  "breakroom": { "kind": "file", "path": ".office/breakroom.md" },
+  "settings": {
+    "drama_level": "spicy",
+    "aside_in_outputs": false,
+    "events_per_run": 1,
+    "hr_score_threshold": -4,
+    "breakroom_trim_lines": 200,
+    "score_events": {
+      "accepted_first_try": 1,
+      "praise": 1,
+      "sent_back": -1,
+      "broke_someones_work": -2,
+      "hr_ruling": 2
+    }
+  },
+  "scores": {},
+  "moods": {},
+  "grudges": [],
+  "alliances": [],
+  "disputes": [],
+  "hr_rulings": [],
+  "awards": [],
+  "runs": 0,
+  "breakroom_read_upto": 0
+}
