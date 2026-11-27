@@ -6,6 +6,7 @@
     "aside_in_outputs": false,
     "events_per_run": 1,
     "hr_score_threshold": -4,
+    "hr_dispute_count": 2,
     "breakroom_trim_lines": 200,
     "score_events": {
       "accepted_first_try": 1,

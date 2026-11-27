@@ -35,14 +35,14 @@ Suggested ruling: compromise. Reply "yes" to accept, or rule however you like.
 - **Workers stay in character** in the break room and in a one-line `Mood: … Aside: …` at the end of their report. Their actual work stays professional.
 - **Workers post to the break room but never read it.** The showrunner reads it and passes on the gossip in the next brief. That keeps the workers focused and gives the state a single writer.
 - **Real events move the scores:** first-try approvals, praise, send-backs, broken builds. The highest score is your favourite and the lowest your nemesis. Grudges always cite what actually happened.
-- **The HR desk is you.** The same point argued twice, an accusation, or a pair score sinking to -4 sends you a short complaint with both sides and a suggested ruling. Your ruling is canon, and the characters react to it. Any real technical question in the fight is flagged separately, so it still goes through your team's normal process.
+- **The HR desk is you.** The same point argued twice, an accusation, a pair score sinking to -4, or a worker writing `HR please` sends you a short complaint with both sides and a suggested ruling. Your ruling is canon, and the characters react to it. Any real technical question in the fight is flagged separately, so it still goes through your team's normal process.
 - **End of run:** awards, a five-line newsletter, and a three-line summary for you.
 
-It works with any setup where one agent briefs others: Claude Code subagents or agent teams, Orca, Conductor, or an agent-office app.
+It works with any setup where one agent briefs others: Claude Code subagents or agent teams, Orca, Conductor, or Munder Difflin.
 
 ## Install
 
-Copy `skills/office-drama/` into your project's `.claude/skills/`, or into `~/.claude/skills/` for every project. The repo also carries a Claude Code plugin manifest (`.claude-plugin/plugin.json`) for adding it through a plugin marketplace.
+Copy `skills/office-drama/` into your project's `.claude/skills/`, or into `~/.claude/skills/` for every project.
 
 Then tell your lead agent something like "run the team with office drama".
 
@@ -64,12 +64,13 @@ Everything lives in `.office/` at the project root. Make sure it's git-ignored; 
 | `aside_in_outputs` | `false` | allow one in-character line at the end of real work outputs |
 | `events_per_run` | `1` | office events per run: quit threats, surprise reviews, forgotten birthdays |
 | `hr_score_threshold` | `-4` | how low a pair's score sinks before HR steps in |
+| `hr_dispute_count` | `2` | how many times the same point is argued before HR steps in |
 | `breakroom_trim_lines` | `200` | when the break room gets summarised |
 | `score_events` | see file | how much each event moves a score |
 
 ## Other break rooms
 
-The break room is a plain file by default. For sandboxed workers there's a **relay** mode: workers put their lines in their report and the showrunner posts them. You can also point it at a chat tool (Slack, Discord, an MCP chat room). Characters always sign their lines, because most tools post every agent under one account.
+The break room is a plain file by default. For sandboxed workers there's a **relay** mode: workers put their lines in their report and the showrunner posts them. You can also point it at a private chat room (Slack, Discord, an MCP chat room) that only the team and you can read. Characters always sign their lines, because most tools post every agent under one account.
 
 ## Guardrails
 
