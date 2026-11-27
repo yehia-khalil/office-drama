@@ -20,7 +20,9 @@
   "grudges": [],
   "alliances": [],
   "disputes": [],
+  "hr_pending": [],
   "hr_rulings": [],
+  "notes_for_next_brief": {},
   "awards": [],
   "runs": 0,
   "breakroom_read_upto": 0

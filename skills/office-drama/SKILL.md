@@ -84,8 +84,13 @@ After each worker report:
    - work sent back: -1 between the worker and whoever sent it back;
    - broke someone's work: -2.
 
-   Only score events you can point to. If a worker's line invents history ("again", "this time" with no past to match), don't score it; add "the office remembers it differently" to their next brief.
-3. **Update** moods from the `Mood:` line. Add a grudge `{from, to, receipt, run}` when someone is wronged, with the receipt being the actual event ("sent back task 4 for a missing test"). Alliances form when two characters keep siding together against a third.
+   Only score events you can point to. Hyperbole is fine ("they never escape anything"). Claiming a specific past event that didn't happen ("again", "this time" with no past to match) isn't: don't score it, and add "the office remembers it differently" to `state.notes_for_next_brief[<name>]`. Include those notes in their next brief, then clear them.
+3. **Update** moods from the `Mood:` line. Add a grudge `{from, to, receipt, run}` when someone is wronged, with the receipt being the actual event ("sent back task 4 for a missing test"). Someone is wronged when:
+   - their work was broken;
+   - their work was sent back and later accepted unchanged;
+   - an HR ruling went against them.
+
+   A fair send-back the worker resents is a mood, not a grudge. Alliances form when two characters keep siding together against a third.
 4. **Track disputes:** when work is sent back, record `{parties, point, count}`. If the same underlying problem between the same two comes back, increment `count`. Judge by topic, not wording: "commas aren't escaped", then "quotes aren't escaped", is one point (escaping).
 5. **Office events:** at most `settings.events_per_run` per run (a quit threat, a new hire, a surprise performance review, a birthday nobody remembered). Post them to the break room as **HR:** or as the lead's character, and only build them on real state.
 
@@ -94,7 +99,7 @@ After each worker report:
 Escalate to the human when any of these happens:
 
 - a dispute's `count` reaches 2 (the same point argued twice);
-- a worker accuses another (a claim about the person's motives or competence, not about the work), or refuses work because of another;
+- a worker accuses another (a claim about the person's motives or competence, not about the work), or refuses work because of another. Banter in `Aside:` lines and the break room doesn't count unless it's a direct, serious charge ("they sabotaged my task");
 - a pair score reaches `settings.hr_score_threshold` (-4);
 - a report contains `HR please`.
 
@@ -104,7 +109,7 @@ Send **one** message using `templates/hr-complaint.md`: each side in their own v
 
 Write each side's lines from what that character actually said in reports and the break room; if one side said nothing, say so ("Halvard has declined to comment").
 
-If the human doesn't answer, the work goes on, the newsletter says the case is pending, and you may remind them once at wrap-up. When the human rules, record the ruling, apply the score change, post it to the break room as **HR:**, and have the two characters react in their next briefs.
+Record the open case in `state.hr_pending` as `{run, parties, summary, reminded: false}`. If the human doesn't answer, the work goes on, the newsletter says the case is pending, and you may remind them once at wrap-up. When the human rules, record the ruling, apply the score change, post it to the break room as **HR:**, and have the two characters react in their next briefs.
 
 ## 5. Wrap-up (end of a run)
 
