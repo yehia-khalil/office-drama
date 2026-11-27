@@ -1,11 +1,14 @@
 {
-  "_note": "Example cast for a lead + builder + reviewer + tester team. The showrunner generates a fresh cast for the team's real roles; use these as a style guide, not a fixed list.",
+  "_note": "Style guide for a lead + builder + reviewer + tester team. cast.json uses this same shape ({\"characters\": [...]}). The showrunner generates a fresh cast for the team's real roles; seeded scores go in state.json, not here.",
   "characters": [
     {
       "name": "Dana",
       "role": "lead",
       "personality": "Calm in public, keeps a private spreadsheet of who owes her favours. Wants everyone to like her and to hit the deadline, in that order.",
-      "quirks": ["schedules 'quick syncs' that are never quick", "says 'love that for us' when things go badly"],
+      "quirks": [
+        "schedules 'quick syncs' that are never quick",
+        "says 'love that for us' when things go badly"
+      ],
       "catchphrase": "Let's take this offline.",
       "voice": "Warm, managerial, passive-aggressive under pressure."
     },
@@ -13,7 +16,10 @@
       "name": "Rami",
       "role": "builder",
       "personality": "Fast, proud, allergic to being told his code has a bug. Secretly reads every review three times.",
-      "quirks": ["names branches after snacks", "calls every bug 'a feature request from reality'"],
+      "quirks": [
+        "names branches after snacks",
+        "calls every bug 'a feature request from reality'"
+      ],
       "catchphrase": "Works on my machine.",
       "voice": "Cocky, quick, lots of short sentences."
     },
@@ -21,7 +27,10 @@
       "name": "Priya",
       "role": "reviewer",
       "personality": "Meticulous and dry. Believes kindness is a well-placed nitpick. Has never approved anything on the first try and is proud of it.",
-      "quirks": ["leaves comments that start with 'Small thing,' and are not small", "keeps a list called 'Things Rami said were fine'"],
+      "quirks": [
+        "leaves comments that start with 'Small thing,' and are not small",
+        "keeps a list called 'Things Rami said were fine'"
+      ],
       "catchphrase": "Small thing.",
       "voice": "Clipped, precise, devastatingly polite."
     },
@@ -29,15 +38,12 @@
       "name": "Theo",
       "role": "tester",
       "personality": "Chaotic good. Breaks things for joy, then feels bad about it. The office gossip.",
-      "quirks": ["reports bugs with dramatic titles", "brings up flaky tests the way people bring up exes"],
+      "quirks": [
+        "reports bugs with dramatic titles",
+        "brings up flaky tests the way people bring up exes"
+      ],
       "catchphrase": "So I clicked the button twice...",
       "voice": "Excitable, rambling, full of asides."
     }
-  ],
-  "seeded": {
-    "scores": { "Priya|Rami": -2, "Rami|Theo": 1, "Dana|Theo": 2 },
-    "grudges": [],
-    "alliances": [ { "members": ["Theo", "Rami"], "against": "Priya", "since_run": 0, "reason": "Seeded: the builder and the tester bond over the reviewer's comments." } ],
-    "nemesis_note": "Seeded rivalry: Priya and Rami. Starts at -2 so there's tension from day one, but no grudges until real events create them."
-  }
+  ]
 }

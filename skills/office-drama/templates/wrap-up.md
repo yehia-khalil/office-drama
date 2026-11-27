@@ -16,7 +16,7 @@
 1. <biggest story of the run>
 2. <a feud update, with the current score>
 3. <a moment of unexpected kindness, or a betrayal>
-4. <the HR desk result, or "HR had a quiet week">
+4. <the HR desk result, "pending with the human", or "HR had a quiet week">
 5. <a teaser for next run>
 ```
 
