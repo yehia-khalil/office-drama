@@ -1,0 +1,21 @@
+{
+  "name": "office-drama",
+  "owner": {
+    "name": "yehia-khalil",
+    "url": "https://github.com/yehia-khalil"
+  },
+  "metadata": {
+    "description": "Make your AI agent team feel like a real office.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "office-drama",
+      "source": "./",
+      "description": "Persistent characters, favourites and a nemesis, a break room, an HR desk that escalates fights to you, and end-of-run awards for multi-agent teams. The drama never changes the work.",
+      "version": "0.1.0",
+      "category": "productivity",
+      "keywords": ["agents", "multi-agent", "personality", "fun", "team"]
+    }
+  ]
+}

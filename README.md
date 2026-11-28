@@ -42,7 +42,20 @@ It works with any setup where one agent briefs others: Claude Code subagents or 
 
 ## Install
 
-Copy `skills/office-drama/` into your project's `.claude/skills/`, or into `~/.claude/skills/` for every project.
+In Claude Code:
+
+```
+/plugin install office-drama --marketplace yehia-khalil/office-drama
+```
+
+On older versions, add the marketplace first:
+
+```
+/plugin marketplace add yehia-khalil/office-drama
+/plugin install office-drama@office-drama
+```
+
+Or copy `skills/office-drama/` into your project's `.claude/skills/`, or into `~/.claude/skills/` for every project.
 
 Then tell your lead agent something like "run the team with office drama".
 
